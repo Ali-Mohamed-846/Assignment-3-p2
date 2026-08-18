@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1137df44-c1f9-492b-aa2a-d53fd71c931d",
+    "name": "omar",
+    "email": "omar@gmail.com",
+    "age": 40
+  },
+  {
+    "id": "a2540044-dd4e-4347-a2bd-ff1cd9b48038",
+    "name": "Ahmed",
+    "email": "ahmed@gmail.com",
+    "age": 22
+  },
+  {
+    "id": "dd650e16-8e06-4e8f-a0b1-2f3c6f08bfc9",
+    "name": "Ali",
+    "email": "ali@gmail.com",
+    "age": 18
+  },
+  {
+    "id": "f874c34e-c9a6-4115-b21c-b7ff69edd080",
+    "name": "fawzy",
+    "email": "fawzy@gmail.com",
+    "age": 30
+  }
+]
